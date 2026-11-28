@@ -28,7 +28,7 @@ My goal is to develop strong Machine Learning skills, build real-world projects,
 * [x] NumPy
 * [x] Pandas Fundamentals
 * [x] Matplotlib Fundamentals
-* [ ] Data Preprocessing
+* [x] Data Preprocessing
 * [ ] Statistics for Machine Learning
 * [ ] Supervised Learning
 * [ ] Unsupervised Learning
