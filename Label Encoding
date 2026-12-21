@@ -1,0 +1,21 @@
+from sklearn.preprocessing import LabelEncoder
+import pandas as pd
+
+#Label Encoding
+
+df = pd.read_csv("Sample_data.csv")
+df_label = df.copy()
+
+le = LabelEncoder()
+
+df_label['Gender Encoded'] = le.fit_transform(df_label['Gender'])
+df_label['Passed Encoded'] = le.fit_transform(df_label['Passed'])
+
+'''print("\nLabel Encoded Data")
+print(df_label[['Name', 'Gender', 'Gender Encoded', 'Passed', 'Passed Encoded']])'''
+
+#One Hot Encoding
+
+df_encoded = pd.get_dummies(df, columns=['City'], dtype=int)
+print("\nOne Hot Encoded (City)")
+print(df_encoded.head())
