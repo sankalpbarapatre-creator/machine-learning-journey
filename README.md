@@ -30,7 +30,7 @@ My goal is to develop strong Machine Learning skills, build real-world projects,
 * [x] Matplotlib Fundamentals
 * [x] Data Preprocessing
 * [ ] Statistics for Machine Learning
-* [ ] Supervised Learning
+* [x] Supervised Learning
 * [ ] Unsupervised Learning
 * [ ] Model Evaluation
 * [ ] Machine Learning Projects
