@@ -1,0 +1,14 @@
+from sklearn.linear_model import LinearRegression
+
+X = [[1], [2], [3], [4], [5]] # Study hours # Double brackets are used because the single[] bracket inside main[] describes the feature of each
+y = [50, 60, 75, 89, 90] # marks scored
+
+model = LinearRegression()
+model.fit(X, y)
+
+hours = float(input("Enter the hours studied = "))
+Predicted_marks = model.predict([[hours]])
+
+print(f"Based on your hours studied {hours}, You may score {Predicted_marks}")
+
+# Linear regression is used when the data is given in a form of line and predicts based on it 
