@@ -1,0 +1,18 @@
+from sklearn.linear_model import LogisticRegression
+
+X = [[1], [2], [3], [4], [5]] #Hours studied
+y = [0, 0, 1, 1, 1] #0 or 1 i.e PASS or FAIL
+
+model = LogisticRegression()
+model.fit(X,y)
+
+hours = float(input("Enter the Hours Studied = "))
+result = model.predict([[hours]])[0] # [0] is used such that the model should give the answers in 0 or 1 and only one answer
+
+if result == 1:
+    print(f"Based on your hours {hours}, You may PASS")
+else:
+    print(f"Based on your hours {hours}, You may FAIL")
+
+# Logistic Regression is a classification method used to give binary answers of 0, 1 or to give the exact prediction of either yes or no or answers of binary type
+
