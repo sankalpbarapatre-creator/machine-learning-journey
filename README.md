@@ -32,7 +32,7 @@ My goal is to develop strong Machine Learning skills, build real-world projects,
 * [ ] Statistics for Machine Learning
 * [x] Supervised Learning
 * [ ] Unsupervised Learning
-* [ ] Model Evaluation
+* [x] Model Evaluation
 * [ ] Machine Learning Projects
 * [ ] Deep Learning
 * [ ] Generative AI
