@@ -1,0 +1,27 @@
+# Decision tree - In decision tree we give the modeel various questions that after answered by user it can predict or tell it's decision
+# For Ex - Dr asks two questions how much fever do you have? and Do you have cought? based on that it gives the answer or prediction that the patient does have a flu or not
+
+from sklearn.tree import DecisionTreeClassifier
+
+X = [
+    [7, 2], # Apple
+    [8, 3], # Apple
+    [9, 8], # Orange
+    [10, 9] # Orange
+]
+
+y = [0, 0, 1, 1]
+
+model = DecisionTreeClassifier()
+
+model.fit(X, y)
+
+size = float(input("Enter the size of the fruit in cms: "))
+shade = float(input("Enter the shade of the fruit (1-10): "))
+
+prediction = model.predict([[size, shade]])[0]
+
+if prediction == 0:
+    print("It's Likely an Apple!")
+else:
+    print("It's Likely an Orange!")    
