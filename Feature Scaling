@@ -1,0 +1,49 @@
+import pandas as pd
+from sklearn.preprocessing import StandardScaler,MinMaxScaler
+from sklearn.model_selection import train_test_split
+
+data = {
+    'StudyHours' : [1,2,3,4,5],
+    'TestScores' : [20, 30, 40, 50, 60]
+}
+
+df = pd.DataFrame(data)
+
+standard_scaler = StandardScaler()
+standard_scaled = standard_scaler.fit_transform(df)
+
+print("Standard Scaler Output")
+print(pd.DataFrame(standard_scaled, columns = ['StudyHours', 'TestScores']))
+
+minmax_scaler = MinMaxScaler()
+minmax_scaled = minmax_scaler.fit_transform(df)
+
+print("\nMin Max Scaler")
+print(pd.DataFrame(minmax_scaled, columns = ['StudyHours', 'TestScores']))
+
+X = df[['StudyHours']]
+Y = df[['TestScores']]
+
+X_train, X_test, Y_train, Y_test = train_test_split(X, Y, test_size = 0.2, random_state=42)
+# random state = 42 gives you same result everytime 
+
+print("Training Data")
+print(X_train)
+
+print("Testing Data")
+print(X_test)
+
+print("Training Data")
+print(Y_train)
+
+print("Testing Data")
+print(Y_test)
+
+# train_test_split divides data into 80,20 part, where 80% data to train and 20% to test 
+
+# Feature_Scaling means that if we see the data and its in 100s, 10s anywhere the deviation is much
+# To reduce it feature scalinf data closer to 0s which can give more accurate decisions
+
+# StandardScaler = It is used to scale the data the mean becomes zero value below it becomes negative , values above it becomes positive
+
+# MinMaxScaler = It is used to scale the data between 0,1 the min becomes 0 , max becomes 1 every other values lies between
