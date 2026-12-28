@@ -1,0 +1,19 @@
+# Confusion matrix - It gives  answer in four things true negative, false negative, true positive , false positive 
+# [TP, FN] 
+# [FP, TN]
+# It helps to know that the model is how much correct and is used to improve accuracy 
+# TN - machine == fail , Student == fail 
+# TP - machine== pass , student == pass 
+# FN - machine == fail, student == pass 
+# FP - machine == pass , student == fail 
+
+from sklearn.metrics import confusion_matrix 
+
+y_true = [0, 1, 0, 0, 0, 1, 1, 1, 0, 1]
+
+y_pred = [0, 1, 0, 0, 0, 1, 1, 0, 0, 1]
+
+cm = confusion_matrix(y_true, y_pred)
+
+print("Confusion Matrix: ")
+print(cm)
