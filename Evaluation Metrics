@@ -1,0 +1,18 @@
+# metrics  - One can say it is a toolbox which is used to tell about accuracy, prediction, recall and f1 score it gives you knowlwdge about your data 
+# accuracy - It means how much your data is correct in percentage
+# precision - It tells how much of the data is correct that is if you predicted 8 results out of 10 then on those out of 8 was correct predictions
+# Recall - It checks how much actual postives your model predicted
+# F1 score - combination of prediction and recall which gives you information percentage by reviewing both 
+
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score 
+
+y_true = [0, 1, 0, 1, 0] # True values
+
+y_pred = [1, 1, 1, 0, 0] # Predicted values
+
+# Evaluation 
+
+print("Accuracy :", accuracy_score(y_true, y_pred))
+print("Precision :", precision_score(y_true, y_pred))
+print("Recall :", recall_score(y_true, y_pred))
+print("F1 score :", f1_score(y_true, y_pred))
