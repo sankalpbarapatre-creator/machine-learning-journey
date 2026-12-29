@@ -1,0 +1,32 @@
+# knn - It is used to predict based on what the neighbours think about
+# suppose 2 out of three neighbours are going to gym it will predict htat 3rd one will also go i.e based on majority
+# Rule - Always use odd numbers 
+# Rule - It checks the value one by one so avoid using it on big datasets
+# k - value of neighbours 
+
+from sklearn.neighbors import KNeighborsClassifier
+
+X = [
+    [180, 7],
+    [200, 7.5],
+    [250, 8],
+    [300, 8.5],
+    [330, 9],
+    [360, 9.5]
+]
+
+y = [[0, 0, 0, 1, 1, 1]][0]  # Where 0 is for apples and 1 is for oranges
+
+model = KNeighborsClassifier(n_neighbors=3)
+
+model.fit(X, y)
+
+weight = float(input("Weight of the fruit in grams: "))
+size = float(input("Size of the fruit in cms: "))
+
+prediction = model.predict([[weight, size]])[0] # [0] is used because without it it will pass the answer in a list and by using it, it only returns the value not list , [1]-list, 1-value so it gives the value
+
+if prediction == 0: 
+    print("It is likely an apple!")
+else:
+    print("It is likely an orange!")    
